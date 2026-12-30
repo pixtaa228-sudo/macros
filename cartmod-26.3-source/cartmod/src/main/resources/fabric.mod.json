@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "cartmod",
+  "version": "1.0.0",
+  "name": "Cart Mod",
+  "description": "Insta cart and crossbow cart on a key press.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.cartmod.CartModClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "key.category.cartmod.main": "Cart Mod",
+  "key.cartmod.insta": "Инста-карт",
+  "key.cartmod.xbow": "Арбалетный карт",
+  "cartmod.no_items": "Cart Mod: в хотбаре нет нужных предметов (арбалет должен быть заряжен)",
+  "cartmod.bad_target": "Cart Mod: смотрите на верх блока в 3-4 блоках, над ним должно быть свободно"
+}

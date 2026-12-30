@@ -1,0 +1,7 @@
+{
+  "key.category.cartmod.main": "Cart Mod",
+  "key.cartmod.insta": "Insta cart",
+  "key.cartmod.xbow": "Crossbow cart",
+  "cartmod.no_items": "Cart Mod: required items are missing from the hotbar (crossbow must be loaded)",
+  "cartmod.bad_target": "Cart Mod: look at the top of a block 3-4 blocks away with free space"
+}
